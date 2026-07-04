@@ -1,0 +1,6 @@
+/gopass
+gopass
+*.exe
+*.test
+*.out
+.DS_Store
